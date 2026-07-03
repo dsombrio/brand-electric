@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brand Electric LLC - Premier electrical contractor serving College Station and all of Texas. Specializing in new construction and multifamily residential electrical services, commercial electrical, and landscape lighting.">
+  <meta name="theme-color" content="#1e3a5f">
+  <title>Brand Electric LLC | Electrical Contractor | College Station, Texas</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --color-brand-navy: #1e3a5f;
+      --color-brand-navy-dark: #152d4a;
+      --color-brand-navy-light: #2a4d7a;
+      --color-brand-electric: #00b4d8;
+      --color-brand-electric-dark: #0096b7;
+      --color-brand-electric-light: #48cae4;
+      --color-brand-gold: #f77f00;
+      --color-brand-gold-dark: #e06c00;
+      --color-white: #ffffff;
+      --color-gray-50: #f8fafc;
+      --color-gray-100: #f1f5f9;
+      --color-gray-200: #e2e8f0;
+      --color-gray-300: #cbd5e1;
+      --color-gray-400: #94a3b8;
+      --color-gray-500: #64748b;
+      --color-gray-600: #475569;
+      --color-gray-700: #334155;
+      --color-gray-800: #1e293b;
+      --color-gray-900: #0f172a;
+      --color-bg-primary: var(--color-white);
+      --color-bg-secondary: var(--color-gray-50);
+      --color-bg-tertiary: var(--color-gray-100);
+      --color-text-primary: var(--color-gray-900);
+      --color-text-secondary: var(--color-gray-600);
+      --color-text-muted: var(--color-gray-500);
+      --color-text-on-dark: var(--color-white);
+      --color-border: var(--color-gray-200);
+      --color-border-dark: var(--color-gray-300);
+      --color-success: #10b981;
+      --color-warning: #f59e0b;
+      --color-error: #ef4444;
+      --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --text-xs: 0.75rem;
+      --text-sm: 0.875rem;
+      --text-base: 1rem;
+      --text-lg: 1.125rem;
+      --text-xl: 1.25rem;
+      --text-2xl: 1.5rem;
+      --text-3xl: 1.875rem;
+      --text-4xl: 2.25rem;
+      --text-5xl: 3rem;
+      --text-6xl: 3.75rem;
+      --space-1: 0.25rem;
+      --space-2: 0.5rem;
+      --space-3: 0.75rem;
+      --space-4: 1rem;
+      --space-5: 1.25rem;
+      --space-6: 1.5rem;
+      --space-8: 2rem;
+      --space-10: 2.5rem;
+      --space-12: 3rem;
+      --space-16: 4rem;
+      --space-20: 5rem;
+      --space-24: 6rem;
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --radius-lg: 12px;
+      --radius-xl: 16px;
+      --radius-2xl: 24px;
+      --radius-full: 9999px;
+      --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.1), 0 2px 4px -2px rgba(15, 23, 42, 0.1);
+      --shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.1), 0 4px 6px -4px rgba(15, 23, 42, 0.1);
+      --shadow-xl: 0 20px 25px -5px rgba(15, 23, 42, 0.1), 0 8px 10px -6px rgba(15, 23, 42, 0.1);
+      --shadow-electric: 0 0 0 1px rgba(0, 180, 216, 0.15), 0 10px 40px -10px rgba(0, 180, 216, 0.25);
+      --shadow-gold: 0 0 0 1px rgba(247, 127, 0, 0.15), 0 10px 40px -10px rgba(247, 127, 0, 0.25);
+      --transition-fast: 150ms ease;
+      --transition-base: 200ms ease;
+      --transition-slow: 300ms ease;
+      --container-max: 1200px;
+      --container-padding: var(--space-6);
+      --z-dropdown: 100;
+      --z-sticky: 200;
+      --z-modal: 300;
+      --z-toast: 400;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-size-adjust: 100%; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }
+    body { font-family: var(--font-sans); font-size: var(--text-base); line-height: 1.6; color: var(--color-text-primary); background-color: var(--color-bg-primary); font-weight: 400; }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; font-size: inherit; cursor: pointer; border: none; background: none; }
+    :focus-visible { outline: 2px solid var(--color-brand-electric); outline-offset: 2px; border-radius: var(--radius-sm); }
+    h1, h2, h3, h4, h5, h6 { font-weight: 600; line-height: 1.15; color: var(--color-text-primary); letter-spacing: -0.02em; }
+    h1 { font-size: clamp(var(--text-4xl), 5vw, var(--text-6xl)); }
+    h2 { font-size: clamp(var(--text-3xl), 4vw, var(--text-5xl)); }
+    h3 { font-size: clamp(var(--text-2xl), 3vw, var(--text-4xl)); }
+    h4 { font-size: clamp(var(--text-xl), 2vw, var(--text-2xl)); }
+    h5 { font-size: clamp(var(--text-lg), 1.5vw, var(--text-xl)); }
+    h6 { font-size: clamp(var(--text-base), 1vw, var(--text-lg)); }
+    p { color: var(--color-text-secondary); line-height: 1.7; }
+    .text-muted { color: var(--color-text-muted); }
+    .text-on-dark { color: var(--color-text-on-dark); }
+    .font-medium { font-weight: 500; }
+    .font-semibold { font-weight: 600; }
+    .font-bold { font-weight: 700; }
+    .container { width: 100%; max-width: var(--container-max); margin: 0 auto; padding: 0 var(--container-padding); }
+    .section { padding: var(--space-16) 0; }
+    @media (max-width: 768px) { .section { padding: var(--space-12) 0; } }
+    .grid { display: grid; gap: var(--space-6); }
+    .grid-2 { grid-template-columns: repeat(2, 1fr); }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    @media (max-width: 1024px) { .grid-3 { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 768px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+    .flex { display: flex; }
+    .flex-col { flex-direction: column; }
+    .items-center { align-items: center; }
+    .justify-center { justify-content: center; }
+    .justify-between { justify-content: space-between; }
+    .gap-2 { gap: var(--space-2); }
+    .gap-3 { gap: var(--space-3); }
+    .gap-4 { gap: var(--space-4); }
+    .gap-6 { gap: var(--space-6); }
+    .gap-8 { gap: var(--space-8); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); padding: var(--space-3) var(--space-6); font-size: var(--text-base); font-weight: 500; line-height: 1.5; border-radius: var(--radius-md); transition: all var(--transition-base); white-space: nowrap; }
+    .btn-primary { background: var(--color-brand-electric); color: var(--color-white); box-shadow: var(--shadow-electric); }
+    .btn-primary:hover { background: var(--color-brand-electric-dark); transform: translateY(-2px); box-shadow: 0 0 0 1px rgba(0, 180, 216, 0.2), 0 15px 50px -15px rgba(0, 180, 216, 0.35); }
+    .btn-primary:active { transform: translateY(0); }
+    .btn-secondary { background: var(--color-white); color: var(--color-brand-navy); border: 2px solid var(--color-brand-navy); }
+    .btn-secondary:hover { background: var(--color-brand-navy); color: var(--color-white); }
+    .btn-gold { background: var(--color-brand-gold); color: var(--color-white); box-shadow: var(--shadow-gold); }
+    .btn-gold:hover { background: var(--color-brand-gold-dark); transform: translateY(-2px); box-shadow: 0 0 0 1px rgba(247, 127, 0, 0.2), 0 15px 50px -15px rgba(247, 127, 0, 0.35); }
+    .btn-outline { background: transparent; color: var(--color-brand-electric); border: 2px solid var(--color-brand-electric); }
+    .btn-outline:hover { background: var(--color-brand-electric); color: var(--color-white); }
+    .btn-lg { padding: var(--space-4) var(--space-8); font-size: var(--text-lg); }
+    .btn-sm { padding: var(--space-2) var(--space-4); font-size: var(--text-sm); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none !important; }
+    .header { position: fixed; top: 0; left: 0; right: 0; z-index: var(--z-sticky); background: rgba(255, 255, 255, 0.95); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--color-border); transition: all var(--transition-base); }
+    .header.scrolled { box-shadow: var(--shadow-md); }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+    .nav-brand { display: flex; align-items: center; gap: var(--space-3); font-size: var(--text-xl); font-weight: 700; color: var(--color-brand-navy); text-decoration: none; }
+    .nav-brand-icon { width: 40px; height: 40px; background: linear-gradient(135deg, var(--color-brand-electric), var(--color-brand-electric-light)); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; color: white; }
+    .nav-links { display: flex; align-items: center; gap: var(--space-8); list-style: none; }
+    .nav-link { font-size: var(--text-sm); font-weight: 500; color: var(--color-text-secondary); transition: color var(--transition-fast); position: relative; }
+    .nav-link:hover, .nav-link:focus { color: var(--color-brand-navy); }
+    .nav-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: var(--color-brand-electric); transition: width var(--transition-base); }
+    .nav-link:hover::after { width: 100%; }
+    .nav-cta { display: flex; align-items: center; gap: var(--space-4); }
+    .nav-phone { display: none; align-items: center; gap: var(--space-2); font-size: var(--text-sm); font-weight: 600; color: var(--color-brand-navy); }
+    .nav-phone svg { width: 20px; height: 20px; color: var(--color-brand-electric); }
+    @media (min-width: 769px) { .nav-phone { display: flex; } }
+    .mobile-menu-btn { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: var(--radius-md); color: var(--color-text-primary); }
+    .mobile-menu-btn:hover { background: var(--color-gray-100); }
+    @media (min-width: 769px) { .mobile-menu-btn { display: none; } }
+    .mobile-menu { position: fixed; top: 72px; left: 0; right: 0; background: var(--color-white); border-bottom: 1px solid var(--color-border); padding: var(--space-6); transform: translateY(-100%); opacity: 0; visibility: hidden; transition: all var(--transition-base); z-index: var(--z-dropdown); }
+    .mobile-menu.open { transform: translateY(0); opacity: 1; visibility: visible; }
+    .mobile-menu-links { display: flex; flex-direction: column; gap: var(--space-4); }
+    .mobile-menu-link { display: block; padding: var(--space-3) var(--space-4); font-size: var(--text-lg); font-weight: 500; color: var(--color-text-primary); border-radius: var(--radius-md); transition: background var(--transition-fast); }
+    .mobile-menu-link:hover { background: var(--color-gray-100); color: var(--color-brand-navy); }
+    .mobile-menu-cta { display: flex; flex-direction: column; gap: var(--space-3); margin-top: var(--space-6); padding-top: var(--space-6); border-top: 1px solid var(--color-border); }
+    .hero { position: relative; min-height: 100vh; display: flex; align-items: center; padding-top: 72px; overflow: hidden; }
+    .hero-bg { position: absolute; inset: 0; z-index: -1; }
+    .hero-bg-image { width: 100%; height: 100%; object-fit: cover; }
+    .hero-bg-overlay { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(30, 58, 95, 0.95) 0%, rgba(30, 58, 95, 0.85) 50%, rgba(21, 45, 74, 0.9) 100%); }
+    .hero-bg-pattern { position: absolute; inset: 0; background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.02'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); opacity: 0.5; }
+    .hero-content { position: relative; z-index: 1; max-width: 720px; }
+    .hero-badge { display: inline-flex; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-4); background: rgba(0, 180, 216, 0.15); border: 1px solid rgba(0, 180, 216, 0.3); border-radius: var(--radius-full); font-size: var(--text-sm); font-weight: 500; color: var(--color-brand-electric-light); margin-bottom: var(--space-6); animation: fadeInUp 0.6s ease-out; }
+    .hero-badge-dot { width: 8px; height: 8px; background: var(--color-brand-electric); border-radius: 50%; animation: pulse 2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(0.9); } }
+    .hero h1 { font-size: clamp(var(--text-4xl), 6vw, var(--text-6xl)); font-weight: 700; line-height: 1.1; color: var(--color-white); letter-spacing: -0.03em; margin-bottom: var(--space-6); animation: fadeInUp 0.6s ease-out 0.1s both; }
+    .hero-highlight { background: linear-gradient(135deg, var(--color-brand-electric-light), var(--color-brand-gold)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .hero p { font-size: clamp(var(--text-lg), 2vw, var(--text-xl)); color: rgba(255, 255, 255, 0.85); line-height: 1.7; margin-bottom: var(--space-8); max-width: 580px; animation: fadeInUp 0.6s ease-out 0.2s both; }
+    .hero-cta-group { display: flex; flex-wrap: wrap; gap: var(--space-4); animation: fadeInUp 0.6s ease-out 0.3s both; }
+    .hero-trust { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-6); margin-top: var(--space-10); padding-top: var(--space-8); border-top: 1px solid rgba(255, 255, 255, 0.1); animation: fadeInUp 0.6s ease-out 0.4s both; }
+    .trust-item { display: flex; align-items: center; gap: var(--space-2); font-size: var(--text-sm); color: rgba(255, 255, 255, 0.7); }
+    .trust-item svg { width: 20px; height: 20px; color: var(--color-brand-electric-light); }
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    .services { background: var(--color-bg-primary); }
+    .section-header { text-align: center; max-width: 720px; margin: 0 auto var(--space-12); }
+    .section-badge { display: inline-flex; align-items: center; gap: var(--space-2); padding: var(--space-1) var(--space-3); background: rgba(0, 180, 216, 0.1); border-radius: var(--radius-full); font-size: var(--text-sm); font-weight: 600; color: var(--color-brand-electric); margin-bottom: var(--space-4); }
+    .section-header h2 { margin-bottom: var(--space-4); }
+    .section-header p { font-size: var(--text-lg); color: var(--color-text-secondary); }
+    .service-card { position: relative; background: var(--color-white); border: 1px solid var(--color-border); border-radius: var(--radius-xl); padding: var(--space-8); transition: all var(--transition-base); overflow: hidden; }
+    .service-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--card-accent); transform: scaleX(0); transform-origin: left; transition: transform var(--transition-base); }
+    .service-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-xl); border-color: var(--color-border-dark); }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-icon { width: 56px; height: 56px; border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; margin-bottom: var(--space-5); background: var(--card-icon-bg); }
+    .service-icon svg { width: 28px; height: 28px; color: var(--card-icon-color); }
+    .service-card h3 { font-size: var(--text-xl); font-weight: 600; color: var(--color-text-primary); margin-bottom: var(--space-3); }
+    .service-card > p { font-size: var(--text-base); color: var(--color-text-secondary); margin-bottom: var(--space-6); line-height: 1.7; }
+    .service-features { list-style: none; margin-bottom: var(--space-6); }
+    .service-feature { display: flex; align-items: flex-start; gap: var(--space-3); padding: var(--space-2) 0; font-size: var(--text-sm); color: var(--color-text-secondary); }
+    .service-feature svg { width: 18px; height: 18px; color: var(--card-icon-color); flex-shrink: 0; margin-top: 2px; }
+    .service-link { display: inline-flex; align-items: center; gap: var(--space-2); font-size: var(--text-sm); font-weight: 600; color: var(--card-icon-color); transition: gap var(--transition-fast); }
+    .service-link:hover { gap: var(--space-3); }
+    .service-link svg { width: 18px; height: 18px; transition: transform var(--transition-fast); }
+    .service-link:hover svg { transform: translateX(2px); }
+    .service-card[data-service="residential"] { --card-accent: var(--color-brand-electric); --card-icon-bg: rgba(0, 180, 216, 0.1); --card-icon-color: var(--color-brand-electric); }
+    .service-card[data-service="commercial"] { --card-accent: var(--color-brand-navy); --card-icon-bg: rgba(30, 58, 95, 0.1); --card-icon-color: var(--color-brand-navy); }
+    .service-card[data-service="landscape"] { --card-accent: var(--color-brand-gold); --card-icon-bg: rgba(247, 127, 0, 0.1); --card-icon-color: var(--color-brand-gold); }
+    .projects { background: var(--color-bg-secondary); }
+    .project-card { position: relative; border-radius: var(--radius-xl); overflow: hidden; aspect-ratio: 4/3; background: var(--color-gray-200); }
+    .project-image { width: 100%; height: 100%; object-fit: cover; transition: transform var(--transition-slow); }
+    .project-card:hover .project-image { transform: scale(1.05); }
+    .project-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30, 58, 95, 0) 0%, rgba(30, 58, 95, 0.3) 50%, rgba(21, 45, 74, 0.95) 100%); padding: var(--space-6); display: flex; flex-direction: column; justify-content: flex-end; opacity: 0; transition: opacity var(--transition-base); }
+    .project-card:hover .project-overlay { opacity: 1; }
+    .project-category { display: inline-block; padding: var(--space-1) var(--space-3); background: rgba(0, 180, 216, 0.2); border: 1px solid rgba(0, 180, 216, 0.4); border-radius: var(--radius-full); font-size: var(--text-xs); font-weight: 600; color: var(--color-brand-electric-light); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: var(--space-3); width: fit-content; }
+    .project-title { font-size: var(--text-xl); font-weight: 600; color: var(--color-white); margin-bottom: var(--space-1); }
+    .project-location { font-size: var(--text-sm); color: rgba(255, 255, 255, 0.7); }
+    .stats { background: var(--color-brand-navy); padding: var(--space-16) 0; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-8); text-align: center; }
+    @media (max-width: 768px) { .stats-grid { grid-template-columns: repeat(2, 1fr); gap: var(--space-6); } }
+    .stat-value { font-size: clamp(var(--text-4xl), 5vw, var(--text-5xl)); font-weight: 700; color: var(--color-white); line-height: 1.1; letter-spacing: -0.02em; margin-bottom: var(--space-2); }
+    .stat-label { font-size: var(--text-base); color: rgba(255, 255, 255, 0.7); font-weight: 400; }
+    .about-cta { background: var(--color-white); }
+    .about-cta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-12); align-items: center; }
+    @media (max-width: 900px) { .about-cta-grid { grid-template-columns: 1fr; } }
+    .about-content h2 { margin-bottom: var(--space-4); }
+    .about-content p { font-size: var(--text-lg); margin-bottom: var(--space-4); }
+    .about-features { display: flex; flex-direction: column; gap: var(--space-4); margin-top: var(--space-8); }
+    .about-feature { display: flex; align-items: flex-start; gap: var(--space-4); }
+    .about-feature-icon { width: 44px; height: 44px; border-radius: var(--radius-md); background: rgba(0, 180, 216, 0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .about-feature-icon svg { width: 22px; height: 22px; color: var(--color-brand-electric); }
+    .about-feature-text h4 { font-size: var(--text-base); font-weight: 600; margin-bottom: var(--space-1); }
+    .about-feature-text p { font-size: var(--text-sm); color: var(--color-text-secondary); margin: 0; }
+    .cta-card { background: linear-gradient(135deg, var(--color-brand-navy) 0%, var(--color-brand-navy-dark) 100%); border-radius: var(--radius-2xl); padding: var(--space-10); position: relative; overflow: hidden; }
+    .cta-card::before { content: ''; position: absolute; top: -50%; right: -50%; width: 100%; height: 100%; background: radial-gradient(ellipse, rgba(0, 180, 216, 0.15) 0%, transparent 70%); pointer-events: none; }
+    .cta-card h3 { font-size: var(--text-3xl); font-weight: 700; color: var(--color-white); margin-bottom: var(--space-4); position: relative; }
+    .cta-card p { font-size: var(--text-lg); color: rgba(255, 255, 255, 0.8); margin-bottom: var(--space-6); position: relative; }
+    .cta-card .btn { position: relative; }
+    .cta-contact { display: flex; flex-direction: column; gap: var(--space-4); margin-top: var(--space-8); padding-top: var(--space-8); border-top: 1px solid rgba(255, 255, 255, 0.1); position: relative; }
+    .cta-contact-item { display: flex; align-items: center; gap: var(--space-3); color: rgba(255, 255, 255, 0.9); font-size: var(--text-base); }
+    .cta-contact-item svg { width: 22px; height: 22px; color: var(--color-brand-electric-light); flex-shrink: 0; }
+    .cta-contact-item a:hover { color: var(--color-brand-electric-light); }
+    .service-areas { background: var(--color-bg-secondary); }
+    .areas-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-4); }
+    .area-card { background: var(--color-white); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: var(--space-6); text-align: center; transition: all var(--transition-base); }
+    .area-card:hover { border-color: var(--color-brand-electric); box-shadow: var(--shadow-lg); }
+    .area-name { font-size: var(--text-lg); font-weight: 600; color: var(--color-text-primary); margin-bottom: var(--space-1); }
+    .area-type { font-size: var(--text-sm); color: var(--color-text-muted); }
+    .area-primary .area-name { color: var(--color-brand-navy); }
+    .area-primary { border-color: var(--color-brand-electric); box-shadow: var(--shadow-electric); }
+    .footer { background: var(--color-gray-900); color: var(--color-white); padding: var(--space-16) 0 var(--space-8); }
+    .footer-grid { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: var(--space-10); margin-bottom: var(--space-12); }
+    @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .footer-grid { grid-template-columns: 1fr; } }
+    .footer-brand { max-width: 300px; }
+    .footer-brand .nav-brand { color: var(--color-white); margin-bottom: var(--space-4); }
+    .footer-brand p { color: rgba(255, 255, 255, 0.6); font-size: var(--text-sm); line-height: 1.7; margin-bottom: var(--space-6); }
+    .footer-social { display: flex; gap: var(--space-3); }
+    .footer-social a { width: 40px; height: 40px; border-radius: var(--radius-md); background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); display: flex; align-items: center; justify-content: center; color: rgba(255, 255, 255, 0.7); transition: all var(--transition-fast); }
+    .footer-social a:hover { background: var(--color-brand-electric); border-color: var(--color-brand-electric); color: var(--color-white); }
+    .footer-social svg { width: 20px; height: 20px; }
+    .footer-title { font-size: var(--text-sm); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: rgba(255, 255, 255, 0.5); margin-bottom: var(--space-4); }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: var(--space-3); }
+    .footer-links a { font-size: var(--text-sm); color: rgba(255, 255, 255, 0.7); transition: color var(--transition-fast); }
+    .footer-links a:hover { color: var(--color-brand-electric-light); }
+    .footer-bottom { padding-top: var(--space-8); border-top: 1px solid rgba(255, 255, 255, 0.1); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-4); }
+    .footer-copyright { font-size: var(--text-sm); color: rgba(255, 255, 255, 0.5); }
+    .footer-legal { display: flex; gap: var(--space-6); }
+    .footer-legal a { font-size: var(--text-sm); color: rgba(255, 255, 255, 0.5); transition: color var(--transition-fast); }
+    .footer-legal a:hover { color: var(--color-brand-electric-light); }
+    .skip-link { position: absolute; top: -100%; left: var(--space-4); background: var(--color-brand-navy); color: var(--color-white); padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); font-weight: 500; z-index: 1000; transition: top var(--transition-fast); }
+    .skip-link:focus { top: var(--space-4); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+    .text-center { text-align: center; }
+    @media print { .header, .hero, .footer, .btn { display: none !important; } .section { padding: var(--space-4) 0 !important; } .service-card { break-inside: avoid; } a { text-decoration: underline; } }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  
+  <header class="header" role="banner">
+    <div class="container">
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="/" class="nav-brand" aria-label="Brand Electric LLC - Home">
+          <div class="nav-brand-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v20M17 7H7a5 5 0 0 0-5 5v3"/>
+              <circle cx="17" cy="17" r="5"/>
+              <line x1="12" y1="12" x2="12" y2="12" stroke-width="4"/>
+            </svg>
+          </div>
+          <span>Brand Electric</span>
+        </a>
+        
+        <ul class="nav-links" role="menubar">
+          <li role="none"><a href="#services" class="nav-link" role="menuitem">Services</a></li>
+          <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
+          <li role="none"><a href="#areas" class="nav-link" role="menuitem">Service Areas</a></li>
+          <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+        </ul>
+        
+        <div class="nav-cta">
+          <a href="tel:+197****0199" class="nav-phone" aria-label="Call us: (979) 555-0199">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>(979) 555-0199</span>
+          </a>
+          <a href="#contact" class="btn btn-primary">Get a Quote</a>
+        </div>
+        
+        <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+    
+    <div class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Mobile menu">
+      <div class="container">
+        <ul class="mobile-menu-links" role="menubar">
+          <li role="none"><a href="#services" class="mobile-menu-link" role="menuitem">Services</a></li>
+          <li role="none"><a href="#projects" class="mobile-menu-link" role="menuitem">Projects</a></li>
+          <li role="none"><a href="#areas" class="mobile-menu-link" role="menuitem">Service Areas</a></li>
+          <li role="none"><a href="#about" class="mobile-menu-link" role="menuitem">About Us</a></li>
+        </ul>
+        <div class="mobile-menu-cta">
+          <a href="tel:+197****0199" class="btn btn-secondary btn-lg" style="width: 100%; justify-content: center;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Call (979) 555-0199
+          </a>
+          <a href="#contact" class="btn btn-primary btn-lg" style="width: 100%; justify-content: center;">Get a Quote</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  
+  <main id="main" role="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <img class="hero-bg-image" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1920&q=80" alt="" loading="eager" fetchpriority="high">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-bg-pattern"></div>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge" aria-label="Licensed and insured electrical contractor">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            <span>Licensed & Insured Electrical Contractor • TECL #38472</span>
+          </div>
+          <h1 id="hero-title">Powering Texas Communities with <span class="hero-highlight">Precision Electrical</span></h1>
+          <p>Brand Electric LLC delivers expert residential, commercial, and landscape lighting services across Texas. Based in College Station, we specialize in new construction and multifamily developments—from townhome communities to luxury custom homes.</p>
+          <div class="hero-cta-group">
+            <a href="#contact" class="btn btn-primary btn-lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>Request a Quote</a>
+            <a href="tel:+197****0199" class="btn btn-secondary btn-lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call (979) 555-0199</a>
+          </div>
+          <div class="hero-trust" role="list" aria-label="Trust indicators">
+            <div class="trust-item" role="listitem"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Licensed & Bonded</span></div>
+            <div class="trust-item" role="listitem"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>24/7 Emergency Service</span></div>
+            <div class="trust-item" role="listitem"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>100% Satisfaction Guarantee</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section id="services" class="services section" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-badge">Our Services</span>
+          <h2 id="services-title">Electrical Solutions for Every Project</h2>
+          <p>From single-family homes to large-scale multifamily developments, we deliver code-compliant, future-ready electrical systems built to last.</p>
+        </header>
+        <div class="grid grid-3" role="list">
+          <article class="service-card" data-service="residential" role="listitem">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            <h3>Residential Electrical</h3>
+            <p>Complete electrical services for new construction homes, townhomes, and luxury residences. We handle everything from rough-in to final trim-out.</p>
+            <ul class="service-features">
+              <li class="service-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>New construction wiring & rough-in</span></li>
+              <li class="service-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Service panel upgrades & replacements</span></li>
+              <li class="service-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Smart home & EV charger installation</span></li>
+              <li class="service-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Lighting design & recessed lighting</span></li>
+              <li class="service-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Code inspections & corrections</span></li>
+            </ul>
+            <a href="#contact" class="service-link"><span>Learn more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </article>
+          
+          <article class="service-card" data-service="commercial" role="listitem">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
+            <h3>Commercial Electrical</h3>
+            <p>Scalable electrical infrastructure for commercial buildings, retail centers, offices, and industrial facilities across Texas.</p>
+            <ul class="service-features">
+              <li class="service-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Tenant build-outs & renovations</span></li>
+              <li class="service-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Three-phase power distribution</span></li>
+              <li class="service-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Commercial lighting & controls</span></li>
+              <li class="service-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Fire alarm & low voltage systems</span></li>
+              <li class="service-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Preventive maintenance programs</span></li>
+            </ul>
+            <a href="#contact" class="service-link"><span>Learn more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </article>
+          
+          <article class="service-card" data-service="landscape" role="listitem">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 7H7a5 5 0 0 0-5 5v3"/><circle cx="17" cy="17" r="5"/><line x1="12" y1="12" x2="12" y2="12" stroke-width="4"/></svg></div>
+            <h3>Landscape Lighting</h3>
+            <p>Custom low-voltage landscape lighting design and installation that enhances curb appeal, safety, and outdoor living spaces.</p>
+            <ul class="service-features">
+              <li class="service-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>LED pathway & accent lighting</span></li>
+              <li class="service-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Architectural uplighting & washing</span></li>
+              <li class="service-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Smart controls & scheduling</span></li>
+              <li class="service-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Pool, patio & outdoor kitchen lighting</span></li>
+              <li class="service-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Energy-efficient LED retrofits</span></li>
+            </ul>
+            <a href="#contact" class="service-link"><span>Learn more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+    
+    <section id="projects" class="projects section" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-badge">Featured Projects</span>
+          <h2 id="projects-title">Recent Work Across Texas</h2>
+          <p>A portfolio of multifamily communities, custom homes, and commercial projects showcasing our expertise in new construction electrical.</p>
+        </header>
+        <div class="grid grid-3" role="list">
+          <article class="project-card" role="listitem">
+            <img class="project-image" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Modern townhome community with architectural lighting" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-category">Multifamily</span>
+              <h3 class="project-title">The Preserve at College Station</h3>
+              <p class="project-location">College Station, TX • 240 Units</p>
+            </div>
+          </article>
+          <article class="project-card" role="listitem">
+            <img class="project-image" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" alt="Luxury apartment complex exterior" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-category">Multifamily</span>
+              <h3 class="project-title">Vista Ridge Apartments</h3>
+              <p class="project-location">Bryan, TX • 312 Units</p>
+            </div>
+          </article>
+          <article class="project-card" role="listitem">
+            <img class="project-image" src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&q=80" alt="High-end custom home with landscape lighting" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-category">Residential</span>
+              <h3 class="project-title">Crescent Lake Estates</h3>
+              <p class="project-location">College Station, TX • Custom Home</p>
+            </div>
+          </article>
+          <article class="project-card" role="listitem">
+            <img class="project-image" src="https://images.unsplash.com/photo-1600607687920-4d2a7a1a68b9?w=800&q=80" alt="Modern townhome row" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-category">Multifamily</span>
+              <h3 class="project-title">Heritage Townhomes</h3>
+              <p class="project-location">Navasota, TX • 84 Units</p>
+            </div>
+          </article>
+          <article class="project-card" role="listitem">
+            <img class="project-image" src="https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=800&q=80" alt="Commercial building exterior" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-category">Commercial</span>
+              <h3 class="project-title">College Station Medical Plaza</h3>
+              <p class="project-location">College Station, TX • 45,000 SF</p>
+            </div>
+          </article>
+          <article class="project-card" role="listitem">
+            <img class="project-image" src="https://images.unsplash.com/photo-1600585154526-990dced4e0d0?w=800&q=80" alt="Landscape lighting at luxury property" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-category">Landscape</span>
+              <h3 class="project-title">Lakeside Retreat Lighting</h3>
+              <p class="project-location">Lake Bryan, TX • Estate Property</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    
+    <section class="stats" aria-labelledby="stats-title">
+      <div class="container">
+        <h2 id="stats-title" class="sr-only">Company Statistics</h2>
+        <div class="stats-grid">
+          <div><div class="stat-value">500+</div><div class="stat-label">Projects Completed</div></div>
+          <div><div class="stat-value">15+</div><div class="stat-label">Years Experience</div></div>
+          <div><div class="stat-value">12</div><div class="stat-label">Team Members</div></div>
+          <div><div class="stat-value">50+</div><div class="stat-label">Texas Cities Served</div></div>
+        </div>
+      </div>
+    </section>
+    
+    <section id="about" class="about-cta section" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-cta-grid">
+          <div class="about-content">
+            <span class="section-badge">About Us</span>
+            <h2 id="about-title">Built on Texas Values, Powered by Expertise</h2>
+            <p>Founded in College Station, Brand Electric LLC has grown from a local residential contractor to a trusted partner for developers, builders, and homeowners across Texas. We combine big-project capability with small-company accountability.</p>
+            <p>Our team of licensed electricians brings decades of combined experience in new construction, multifamily developments, and custom residential work. Every project—whether a 300-unit apartment complex or a single custom home—receives the same attention to detail and code compliance.</p>
+            <div class="about-features">
+              <div class="about-feature">
+                <div class="about-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                <div class="about-feature-text"><h4>Texas Licensed & Insured</h4><p>TECL #38472 • Fully bonded for your protection</p></div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+                <div class="about-feature-text"><h4>24/7 Emergency Response</h4><p>When you need us, we're there—day or night</p></div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+                <div class="about-feature-text"><h4>Code-First Approach</h4><p>Every installation meets or exceeds NEC & local codes</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="cta-card" id="contact">
+            <h3>Ready to Start Your Project?</h3>
+            <p>From initial consultation to final inspection, we make the electrical process seamless. Get a detailed quote within 24 hours.</p>
+            <a href="tel:+19795550199" class="btn btn-primary btn-lg" style="width: 100%; justify-content: center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call (979) 555-0199</a>
+            <div class="cta-contact">
+              <div class="cta-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>2500 Texas Ave S, College Station, TX 77840</span></div>
+              <div class="cta-contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span>estimates@brandelectrictx.com</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section id="areas" class="service-areas section" aria-labelledby="areas-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-badge">Service Areas</span>
+          <h2 id="areas-title">Serving Communities Across Texas</h2>
+          <p>Based in College Station with crews deployed throughout Central, South, and East Texas. Wherever you're building, we'll be there.</p>
+        </header>
+        <div class="areas-grid">
+          <article class="area-card area-primary"><h3 class="area-name">College Station / Bryan</h3><p class="area-type">Primary Office & HQ</p></article>
+          <article class="area-card"><h3 class="area-name">Houston Metro</h3><p class="area-type">Greater Houston Area</p></article>
+          <article class="area-card"><h3 class="area-name">Austin Metro</h3><p class="area-type">Central Texas</p></article>
+          <article class="area-card"><h3 class="area-name">San Antonio</h3><p class="area-type">South Texas</p></article>
+          <article class="area-card"><h3 class="area-name">Dallas / Fort Worth</h3><p class="area-type">North Texas</p></article>
+          <article class="area-card"><h3 class="area-name">Waco / Temple</h3><p class="area-type">Central Texas Corridor</p></article>
+          <article class="area-card"><h3 class="area-name">Navasota / Brenham</h3><p class="area-type">Brazos Valley Region</p></article>
+          <article class="area-card"><h3 class="area-name">Huntsville / Conroe</h3><p class="area-type">East Texas</p></article>
+        </div>
+      </div>
+    </section>
+    
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="nav-brand" aria-label="Brand Electric LLC - Home">
+            <div class="nav-brand-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v20M17 7H7a5 5 0 0 0-5 5v3"/>
+                <circle cx="17" cy="17" r="5"/>
+                <line x1="12" y1="12" x2="12" y2="12" stroke-width="4"/>
+              </svg>
+            </div>
+            <span>Brand Electric</span>
+          </a>
+          <p>Premier electrical contractor serving College Station and all of Texas. Specializing in new construction, multifamily developments, and custom residential electrical services.</p>
+          <div class="footer-social">
+            <a href="https://facebook.com" aria-label="Facebook" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="https://instagram.com" aria-label="Instagram" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="https://linkedin.com" aria-label="LinkedIn" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+            <a href="https://twitter.com" aria-label="Twitter/X" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 9.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25h8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Services">
+          <h3 class="footer-title">Services</h3>
+          <ul class="footer-links">
+            <li><a href="#services">Residential Electrical</a></li>
+            <li><a href="#services">Commercial Electrical</a></li>
+            <li><a href="#services">Landscape Lighting</a></li>
+            <li><a href="#services">New Construction Wiring</a></li>
+            <li><a href="#services">Panel Upgrades</a></li>
+            <li><a href="#services">EV Charger Installation</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="Company">
+          <h3 class="footer-title">Company</h3>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#projects">Our Projects</a></li>
+            <li><a href="#areas">Service Areas</a></li>
+            <li><a href="#contact">Get a Quote</a></li>
+            <li><a href="tel:+19795550199">Emergency Service</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="Contact">
+          <h3 class="footer-title">Contact</h3>
+          <ul class="footer-links">
+            <li><a href="tel:+19795550199">(979) 555-0199</a></li>
+            <li><a href="mailto:estimates@brandelectrictx.com">estimates@brandelectrictx.com</a></li>
+            <li><a href="#contact">2500 Texas Ave S, College Station, TX 77840</a></li>
+            <li><a href="#contact">Mon-Fri: 7:00 AM - 6:00 PM</a></li>
+            <li><a href="#contact">24/7 Emergency Available</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2025 Brand Electric LLC. All rights reserved. TECL #38472</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">License Verification</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+  
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = mobileMenu.classList.toggle('open');
+        mobileMenuBtn.setAttribute('aria-expanded', isOpen);
+      });
+      
+      // Close menu when clicking a link
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.remove('open');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+    
+    // Header scroll effect
+    const header = document.querySelector('.header');
+    let lastScroll = 0;
+    
+    window.addEventListener('scroll', () => {
+      const currentScroll = window.pageYOffset;
+      
+      if (currentScroll > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+      
+      lastScroll = currentScroll;
+    });
+    
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        
+        const target = document.querySelector(targetId);
+        if (target) {
+          e.preventDefault();
+          const headerOffset = 72;
+          const elementPosition = target.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+          
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+    
+    // Intersection Observer for animations
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px 0px -50px 0px',
+      threshold: 0.1
+    };
+    
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+    
+    // Observe service cards and project cards
+    document.querySelectorAll('.service-card, .project-card, .area-card, .about-feature, .stat-value').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
